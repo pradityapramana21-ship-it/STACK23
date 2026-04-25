@@ -57,4 +57,15 @@ public class StackTugasMahasiswa23 {
     public int count() {
         return top + 1;
 }
+public String konversiDesimalKeBiner(int kode) {
+    StackKonversi23 stackBiner = new StackKonversi23();
+    while (kode != 0) {
+        int sisa = kode % 2;
+        stackBiner.push(sisa);
+        kode = kode / 2; }
+    String biner = "";
+    while (!stackBiner.isEmpty()) {
+        biner += stackBiner.pop(); }
+    return biner;
+}
 }
